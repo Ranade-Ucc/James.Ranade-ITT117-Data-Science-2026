@@ -189,4 +189,5 @@ Most Explicity and Loud Artists
 1. Completed.
 
 **Data Ethics & Bias Audit**
+
 With the data that has been discovered it can be misconstrued that the use of explicity lyrics or material in tracks would lead to a lower popularity overall for the music that is being made and streamed on Spotify. Spotify alone doesn’t give a full view of the music landscape worldwide. Popularity also isn’t only determined by explicity there are a lot of things that can affect it like marketing and genre as seen with the Iranian genre. This means that the finds show a small correlation within the dataset but isn’t proof that explicit music causes lower popularity overall.
