@@ -179,6 +179,16 @@ Most Explicity and Loud Artists
     --This was made to find out which track is the loudest, most explicit and most popular when the loudness is over 0. 
 ------------------------------------------------------------------------------
 
+Duration_Popularity_Explicit
+------------------------------------------------------------------------------
+    Select AVG(full_duration) AS Duration, album_name as Album, popularity AS Popularity, count(Proper_Track_ID) AS Number_of_Tracks, SUM(explicit) AS Explicity_Songs from Track_Metrics 
+    Where popularity > 80 
+    GROUP BY Album 
+    ORDER BY popularity DESC
+    --Used to find out what the most popular songs are based on their average duration and explicity
+------------------------------------------------------------------------------
+
+
 6. After the data is gathered for each query, export the results as a CSV and import them into Tableau Desktop Public to create visualizations. Do this by first creating the visualizations from the data gathered and then add them to a Dashboard.
 <img width="1547" height="988" alt="image" src="https://github.com/user-attachments/assets/bc6120eb-8ac7-4a4c-9b39-ac7e41b0e6d5" />
 
