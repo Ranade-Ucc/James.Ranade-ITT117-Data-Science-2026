@@ -132,10 +132,11 @@ Most Explicity and Loud Artists
     --This was made to find out which track is the loudest, most explicit and most popular when the loudness is over 0. 
 ------------------------------------------------------------------------------
 
-6.After the data is gathered for each query export the results as a CSV and send them to Tableau Desktop Public and create visualizations then add them to a Dashboard.
+6. After the data is gathered for each query, export the results as a CSV and import them into Tableau Desktop Public to create visualizations. Do this by first creating the visualizations from the data gathered and then add them to a Dashboard.
 <img width="1547" height="988" alt="image" src="https://github.com/user-attachments/assets/bc6120eb-8ac7-4a4c-9b39-ac7e41b0e6d5" />
 
-7. Publish to Tableau public and add the link to your GitHub Repo and you are finished.
+7. Publish to Tableau public and add the link to your GitHub Repo and you are finished. Do this by saving to the Tableau Public servers "Save to Tableau Public As"
+<img width="291" height="240" alt="image" src="https://github.com/user-attachments/assets/b47a61e8-d997-46d3-bde8-3a8e63154384" />
 
 **Status**
 1. Completed.
