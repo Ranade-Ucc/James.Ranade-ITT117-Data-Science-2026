@@ -84,9 +84,9 @@ Create Tacks
   	PRIMARY KEY("Proper_Track_ID"));
 ------------------------------------------------------------------------------
 
-5. Query the database tables to uncover information about the track, album and artist popularity.
+5. Query the database tables to uncover information about the tracks, albums and artists popularity.
 
-Query - Explicty of Tracks based on Duration and Popularity
+Explicty of Tracks based on Duration and Popularity
 ------------------------------------------------------------------------------
     SELECT Track_Metrics.popularity AS Popularity, SUM(Track_Metrics.full_duration) AS Duration, AVG(Track_Metrics.explicit) AS AVG_Explicity FROM Track_Metrics 
     INNER JOIN Tracks on Track_Metrics.Proper_Track_ID = Tracks.Proper_Track_ID
@@ -96,5 +96,31 @@ Query - Explicty of Tracks based on Duration and Popularity
     --Checking to see if the most popular songs have an average Explicity and how long the are overall in length.
 ------------------------------------------------------------------------------
 
+Extreme Energy Tracks
+------------------------------------------------------------------------------
+    Select DISTINCT album_id, album_name, Track_Energy From Track_Metrics 
+    WHERE loudness > 0 
+    AND tempo > 100 
+    ORDER BY album_name ASC 
+    --This was made to check which had high loudness and a fast tempo. This would be categorized as a high Energy Song without using just the energy column/field -- 
+------------------------------------------------------------------------------
+
+Most Explicit Artists
+------------------------------------------------------------------------------
+    Select Artists.artists AS Explicit_Artists, COUNT( DISTINCT Track_metrics.Proper_Track_ID) AS Amount_of_Explicit_Tracks FROM Track_Metrics RIGHT JOIN Artists on Track_Metrics.Artist_ID = Artists.artist_id
+    WHERE explicit = 1 
+    GROUP BY Artists.artists 
+    ORDER BY Amount_of_Explicit_Tracks DESC;
+    --This was made to find out which artist was the most explicit. 
+------------------------------------------------------------------------------
+
+Most Explicity Albums
+------------------------------------------------------------------------------
+    Select DISTINCT album_name AS Albums, COUNT( DISTINCT Proper_Track_ID) AS Amount_of_Explicit_Tracks, popularity AS Album_Popularity FROM Track_Metrics
+    WHERE explicit = 1 
+    GROUP BY album_name 
+    ORDER BY Amount_of_Explicit_Tracks DESC;
+    --This was made to find out which album had the most explicit songs on it. 
+------------------------------------------------------------------------------
 **Status**
 1. Completed.
