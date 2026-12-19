@@ -24,7 +24,7 @@ The questions asked were;
   3. Tableau for Data Visualization.
 
 **Approach**
-  1. The data was first loaded into Excel's power query for cleaning from the initial flat dataset table. This is were the fields were normalized with correct data types.
+  1. The data was first loaded into Excel's power query for cleaning from the initial flat dataset table. This is were the fields were normalized with correct data types. The only duplicates that were removed at this point were the repeating track_id in the original dataset.
 
 Excel Track Metrics Table
 -----------------------------------------------------------------------------
@@ -73,10 +73,9 @@ Excel Tracks Table
     •	track_name - Text
 -----------------------------------------------------------------------------
 
-  2. Three tables were made from the original dataset which were Artist, Album, Track & Track Metrics with their own IDs as primary keys and duplicate records removed and names normalized to "Capitalize Each Word"
+  2. Three tables were then made from the original dataset which were Artist, Album, Track & Track Metrics with their own IDs as primary keys. The duplicate records removed, unecessary columns removed and names normalized to "Capitalize Each Word" for each table.
   3. Calculation Columns: The tables were then loaded and calculated columns were added to track Metrics which were the primary keys of the other tables (Album, Artist and Tracks). This was done through XLookups e.g (=XLOOKUP([@[track_name]],Tracks!B:B,Tracks!A:A,"Could Not be Identified",-1)). A new calculated column was made for the duration_ms column called Full_duration to better display the length of a track and changed to MM:SS in the custom format options. Tying the properly made IDs to the track list makes querying data easier to do.
-  4. Creation SQL Database and Tables in DB Browser by importing the export CSV's from excel
-
+  4. Creation of a SQL Database and Tables in DB Browser by importing the export CSV's from excel.
 -----------------------------------------------------------------------------
 Create Track_Metrics Table
 -----------------------------------------------------------------------------
