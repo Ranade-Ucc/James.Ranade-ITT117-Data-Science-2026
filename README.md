@@ -122,5 +122,20 @@ Most Explicity Albums
     ORDER BY Amount_of_Explicit_Tracks DESC;
     --This was made to find out which album had the most explicit songs on it. 
 ------------------------------------------------------------------------------
+
+Most Explicity and Loud Artists
+------------------------------------------------------------------------------
+    Select DISTINCT Artists.artists,Track_Metrics.loudness,Track_Metrics.popularity,Track_Metrics.explicit from Track_Metrics LEFT JOIN Artists on Track_Metrics.artist_id = Artists.artist_id
+    WHERE Track_Metrics.loudness > 0 AND Track_Metrics.explicit = 1
+    GROUP BY Artists.artist_id
+    ORDER BY Track_Metrics.popularity DESC
+    --This was made to find out which track is the loudest, most explicit and most popular when the loudness is over 0. 
+------------------------------------------------------------------------------
+
+6.After the data is gathered for each query export the results as a CSV and send them to Tableau Desktop Public and create visualizations then add them to a Dashboard.
+<img width="1547" height="988" alt="image" src="https://github.com/user-attachments/assets/bc6120eb-8ac7-4a4c-9b39-ac7e41b0e6d5" />
+
+7. Publish to Tableau public and add the link to your GitHub Repo and you are finished.
+
 **Status**
 1. Completed.
