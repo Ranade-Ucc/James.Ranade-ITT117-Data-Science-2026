@@ -24,8 +24,9 @@ The questions asked were;
   3. Tableau for Data Visualization.
 
 **Approach**
-  1. Loading the Data: The data was first loaded into Excel's power query for cleaning from the initial flat dataset table. 3
-  2. After the files were closed and loaded from power Query
+  1. Loading the Data: The data was first loaded into Excel's power query for cleaning from the initial flat dataset table. This is were the fields were normalized with correct data types.
+  2. Additional tables: Three tables were made from the original dataset which were Artist, Album, Track & Track Metrics with their own IDs as primary keys and duplicate records removed and names normalized to "Capitalize Each Word"
+  3. Calculation Columns: The tables were then loaded and calculated columns were added to track Metrics which were the primary keys of the other tables. This was done through XLookups from the 
 
 **Status**
 1. In progress
