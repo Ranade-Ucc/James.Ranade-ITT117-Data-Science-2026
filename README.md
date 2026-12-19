@@ -16,3 +16,9 @@ The questions asked were;
 
 **Dashboard Screenshot**
 <img width="1898" height="913" alt="Screenshot 2026-12-19 100000" src="https://github.com/user-attachments/assets/a6142587-a035-4f3b-909f-bc48be57c2a0" />
+
+**Tools used:**
+
+  1. Microsoft Excel 365 for data cleaning.
+  2. SQL DB Browser for querying.
+  3. Tableau for Data Visualization.
