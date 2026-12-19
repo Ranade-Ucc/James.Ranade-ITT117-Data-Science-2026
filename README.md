@@ -26,3 +26,6 @@ The questions asked were;
 **Approach**
   1. Loading the Data: The data was first loaded into Excel's power query for cleaning from the initial flat dataset table. 3
   2. After the files were closed and loaded from power Query
+
+**Status**
+1. In progress
