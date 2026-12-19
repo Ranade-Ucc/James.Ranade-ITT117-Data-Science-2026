@@ -22,3 +22,7 @@ The questions asked were;
   1. Microsoft Excel 365 for data cleaning.
   2. SQL DB Browser for querying.
   3. Tableau for Data Visualization.
+
+**Approach**
+  1. Loading the Data: The data was first loaded into Excel's power query for cleaning from the initial flat dataset table. 3
+  2. After the files were closed and loaded from power Query
